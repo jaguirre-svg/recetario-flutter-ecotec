@@ -128,4 +128,4 @@ Todo el código fue integrado, probado, adaptado en paleta institucional (azul m
 
 ## Video demostrativo
 
-* **Enlace al video demo (2-3 min):** *Colocar aquí el enlace de Google Drive o YouTube antes del último commit*
+* **Enlace al video demo (2-3 min):** https://drive.google.com/file/d/1x5rAXReiEZxxtsBe8IbrdgCzORkFflxa/view?usp=sharing
