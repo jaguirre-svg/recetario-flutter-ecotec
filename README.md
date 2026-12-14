@@ -11,7 +11,7 @@ Aplicación móvil desarrollada en Flutter que consume la API REST pública de *
 * **Institución:** Universidad Ecotec (`ecoteconline.edu.ec`)
 * **Asignatura:** Programación para Dispositivos Móviles (Programación IV)
 * **Docente:** Gregorio Cruz
-* **Colaborador(es):** *Pendiente de registrar tras fusión de Pull Request*
+* **Modalidad:** Entrega individual
 
 ---
 
@@ -49,7 +49,7 @@ Aplicación móvil desarrollada en Flutter que consume la API REST pública de *
 * **Framework y lenguaje:** Flutter 3.50.3 / Dart (Null Safety)
 * **Paquete `http`:** Consumo de endpoints REST de TheMealDB.
 * **Paquete `shared_preferences`:** Persistencia clave-valor local para favoritos y preferencia de tema.
-* **Control de versiones:** Git y GitHub con flujo de ramas y *Conventional Commits*.
+* **Control de versiones:** Git y GitHub con flujo de *Conventional Commits* y protección de rama `main`.
 
 ---
 
@@ -111,7 +111,7 @@ Al migrar la paleta por defecto hacia colores institucionales personalizados (`C
 
 ## Colaboración en GitHub
 
-* **Pull Request recibido:** *Se actualizará con el enlace del PR aprobado y el usuario del compañero colaborador.*
+* **Modalidad:** Entrega individual. Se implementó flujo de trabajo con *Conventional Commits* (`feat:`, `style:`, `chore:`, `docs:`, `test:`) y configuración de regla de protección de rama en `main`.
 
 ---
 
@@ -128,4 +128,4 @@ Todo el código fue integrado, probado, adaptado en paleta institucional (azul m
 
 ## Video demostrativo
 
-* **Enlace al video demo (2-3 min):** *Se agregará enlace de YouTube (no listado) o Google Drive tras grabar la demostración.*
+* **Enlace al video demo (2-3 min):** *Colocar aquí el enlace de Google Drive o YouTube antes del último commit*
